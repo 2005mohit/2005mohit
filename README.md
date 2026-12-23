@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=header&text=Mohit%20Chandra%20Fulara&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%7C%20Bioinformatics%20%7C%20Healthcare%20Analytics%20%7C%20ML&descAlignY=58&descSize=15&animation=fadeIn"  />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=header&text=Mohit%20Chandra%20Fulara&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Development%20%7C%20Cloud%20%26%20DevOps%20%7C%20Networking%20%7C%20AI%20Research&descAlignY=58&descSize=15&animation=fadeIn" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=4FC3F7&center=true&vCenter=true&width=780&lines=Data+Analytics+%7C+SQL+%2B+Python+%2B+Statistics;Machine+Learning+%7C+Classification+%2B+Survival+Analysis;Power+BI+%7C+Dashboards+%26+Business+Storytelling;Bioinformatics+%26+Computational+Biology;Healthcare+%26+Clinical+Data+Analysis" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=4FC3F7&center=true&vCenter=true&width=780&lines=AI+Development+%7C+LLM-Powered+Applications;RAG+Systems+%7C+Intelligent+AI+Assistants;Cloud+%26+DevOps+%7C+Building+Reliable+Systems;Networking+Fundamentals+%7C+Secure+Infrastructure;AI+Research+%7C+Turning+Ideas+into+Real+Tools" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,74 +21,75 @@
 
 ## About Me
 
-> Data Analyst with a **B.Sc Biotechnology background**, focused on turning raw data into decision-ready insights across both **generic cross-industry problems** (churn, retention, customer behavior) and **healthcare/biotech-specific problems** (clinical trial attrition, patient outcomes, genomic data). Comfortable across the full analytics pipeline — **SQL for extraction, Python/pandas for cleaning and feature engineering, statistical testing and survival analysis for inference, scikit-learn + SHAP for interpretable machine learning, and Power BI for business-facing dashboards.** A biotechnology foundation drives an added interest in applying rigorous statistical methods (Kaplan-Meier, Cox regression) to clinical and genomic datasets — bridging domain knowledge with modern data-analytics tooling.
+> AI-focused developer and researcher with hands-on experience building practical **AI-powered applications** that solve real-world problems. Skilled in **AI development** (LLMs, NLP, RAG-based systems), with working knowledge of **cloud platforms, DevOps workflows, and networking fundamentals** to build, deploy, and maintain reliable systems. Passionate about **AI research** and translating ideas into usable tools — from prototype to production-ready solutions.
 
 ---
 
 ## Projects
 
-### Customer Churn & Retention Analysis *(Cross-Industry)*
-> Predicting which customers are about to leave — and translating that prediction into a retention-cost business case
+### AI Log Analyzer
+> An AI-powered tool that turns noisy system/application logs into actionable insights
 
-- Performed **exploratory data analysis** on customer churn patterns across tenure, contract type, pricing plan, and usage behavior
-- Ran **statistical hypothesis testing** (chi-square, logistic regression significance) to identify which factors are *significantly* associated with churn, not just correlated by chance
-- Built a **classification model** (Logistic Regression / Random Forest) to score each customer's churn probability
-- Used **SHAP (SHapley Additive exPlanations)** to make predictions interpretable — explaining *why* a specific customer is flagged as high-risk
-- Translated model output into a **cost-impact framework**: estimated revenue saved by retaining high-risk customers vs. the cost of acquiring replacements
-- Delivered a **business-facing Power BI dashboard** giving the retention team clear, segment-level "who to target and why" recommendations
+- Built an intelligent log analysis system to parse and interpret unstructured logs, helping identify **errors, anomalies, and recurring patterns** faster
+- Leveraged **NLP/LLM-based techniques** to generate human-readable summaries and root-cause hints from raw log data
+- Improved debugging workflows by reducing manual log triage and surfacing the most relevant issues quickly
+- Designed for practical operational use, making log investigation more efficient and accessible
 
-`Python` `pandas` `scikit-learn` `SHAP` `SQL` `BigQuery` `Power BI` `scipy.stats`
+`Python` `LLMs` `NLP` `Log Analysis` `Anomaly Detection` `APIs`
 
 ---
 
-### Clinical Trial Patient Dropout Analysis *(Biotech / Pharma)*
-> Modeling not just *if* a trial patient will drop out, but *when* — using survival analysis techniques rarely seen in entry-level analytics portfolios
+### AI Legal Assistant
+> A context-aware assistant for querying legal documents and getting grounded responses
 
-- Analyzed dropout patterns across **trial phase, treatment arm, demographic group, and adverse-event occurrence**
-- Applied **Kaplan-Meier survival analysis** to estimate patient retention probability over time and compared survival curves across treatment arms
-- Used **Cox Proportional Hazards regression** to identify which covariates (age, dosage, site, comorbidity) significantly increase dropout risk
-- Built a **dropout-risk prediction model** to flag high-risk patients at a given point in the trial timeline
-- Translated statistical findings into an **actionable framework for trial coordinators** (e.g., intervention timing, at-risk subgroups)
-- Delivered a **Power BI dashboard** summarizing survival/retention trends for a non-technical clinical operations audience
+- Developed an AI legal assistant that helps users explore legal documents and receive **clear, context-aware answers**
+- Implemented a **retrieval-augmented generation (RAG)** workflow to ground responses in relevant document context
+- Focused on improving accessibility of legal information through a conversational, user-friendly interface
+- Built with an emphasis on reliable retrieval, response relevance, and practical usability
 
-`Python` `lifelines` `statsmodels` `scikit-learn` `SQL` `BigQuery` `Power BI`
+`Python` `LLMs` `RAG` `Vector Search` `LangChain` `NLP`
+
+---
+
+### Content Authenticity Tool
+> A tool for assessing digital content trustworthiness in the age of AI-generated media
+
+- Built a content authenticity tool to help evaluate whether digital content is **original, manipulated, or AI-generated**
+- Combined AI/ML analysis signals to flag authenticity risks and support trust & safety use cases
+- Designed to promote **responsible AI use** by making content verification more accessible and actionable
+- Focused on clear outputs that help users understand why content may be flagged
+
+`Python` `Machine Learning` `Deep Learning` `NLP` `AI Safety`
 
 ---
 
 ## Tech Arsenal
 
-### Data Analytics & BI
+### AI Development & Research
 <div align="center">
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas_%2F_NumPy-150458?style=flat&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel_(Advanced)-217346?style=flat&logo=microsoftexcel&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0A66C2?style=flat) ![NLP](https://img.shields.io/badge/NLP-2C3E50?style=flat) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black) ![Vector DBs](https://img.shields.io/badge/Vector_Databases-4B0082?style=flat)
 
 </div>
 
-### Statistics & Machine Learning
+### Cloud & DevOps
 <div align="center">
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP_(Interpretability)-6C3483?style=flat) ![Hypothesis Testing](https://img.shields.io/badge/Hypothesis_Testing-2C3E50?style=flat) ![Survival Analysis](https://img.shields.io/badge/Survival_Analysis_(Kaplan--Meier%2FCox)-24B26B?style=flat) ![statsmodels](https://img.shields.io/badge/statsmodels-2C3E50?style=flat&logo=python&logoColor=white) ![lifelines](https://img.shields.io/badge/lifelines-24B26B?style=flat)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2C3E50?style=flat) ![Cloud Deployment](https://img.shields.io/badge/Cloud_Deployment-4285F4?style=flat&logo=googlecloud&logoColor=white)
 
 </div>
 
-### Bioinformatics & Computational Biology
+### Networking
 <div align="center">
 
-![Biopython](https://img.shields.io/badge/Biopython-3776AB?style=flat&logo=python&logoColor=white) ![BLAST](https://img.shields.io/badge/BLAST-005C99?style=flat&logo=biorxiv&logoColor=white) ![NGS](https://img.shields.io/badge/NGS_Data_Analysis-2C3E50?style=flat) ![GATK](https://img.shields.io/badge/GATK_(Variant_Calling)-4EAA25?style=flat) ![Samtools/BWA](https://img.shields.io/badge/Samtools_%2F_BWA_%2F_Bowtie2-1A1A2E?style=flat) ![Nextflow](https://img.shields.io/badge/Nextflow_%2F_Snakemake-24B26B?style=flat) ![R/Bioconductor](https://img.shields.io/badge/R_%2F_Bioconductor-276DC3?style=flat&logo=r&logoColor=white) ![Genomics](https://img.shields.io/badge/Genome_Assembly_%26_Annotation-2C3E50?style=flat) ![Phylogenetics](https://img.shields.io/badge/Phylogenetics-7B42BC?style=flat)
-
-</div>
-
-### Cloud & Data Infrastructure
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![S3](https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white) ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat) ![DNS](https://img.shields.io/badge/DNS-2C3E50?style=flat) ![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-005571?style=flat) ![Network Security](https://img.shields.io/badge/Network_Security-8B0000?style=flat) ![Routing & Switching](https://img.shields.io/badge/Routing_%26_Switching-1A1A2E?style=flat) ![Firewalls](https://img.shields.io/badge/Firewalls-E34F26?style=flat)
 
 </div>
 
 ### Programming & Tools
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 </div>
 
