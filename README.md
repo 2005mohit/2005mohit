@@ -1,7 +1,8 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mohit%20Chandra%20Fulara&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Development%20%7C%20Cloud%20%26%20DevOps%20%7C%20Networking%20%7C%20AI%20Research&descAlignY=58&descSize=16&v=2" alt="Mohit Chandra Fulara banner" />
+# Mohit Chandra Fulara
+
+### AI Development | Cloud & DevOps | Networking | AI Research
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
@@ -106,8 +107,6 @@
 ---
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer&v=2" alt="footer banner" />
 
 *⭐ From [2005mohit](https://github.com/2005mohit) — If something caught your eye, drop a star!*
 
